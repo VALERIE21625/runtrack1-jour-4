@@ -1,0 +1,70 @@
+.blabla {
+    font: size 60px;
+    color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 950px;
+    height: 100px;
+
+}
+
+.quisommes {
+    display: flow-root;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.somme {
+    font: size 35px;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.contact img {
+    width: 400px;
+    height: auto;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    margin: 0;
+}
+
+.logo-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-contact>img {
+    width: 10px;
+    height: auto;
+}
+
+.cyber {
+    font-size: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333333;
+}
+
+.lienbas>a {
+    color: whitesmoke;
+}
+
+.lienbas {
+    display: grid;
+}
